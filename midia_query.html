@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+@media (min-width: 320px) and (max-width: 767px) {
+    body{
+        font-size: 20px;
+        background-color: black;
+    }
+    p{
+        display: none;
+    }
+    h1,h3{
+        color: yellow;
+    }
+    .img1{
+        display: none;
+    }
+}
+    
+/*  from 768px and up */
+@media (min-width: 768px) {
+
+body {
+
+}
+}
+ /*  from 1024 and up */
+ @media (min-width: 1824px) {
+    body{
+        background-color: yellow;
+    }
+ }
+
+ /*  from 1224px and up */
+ @media (min-width: 1224px) {
+    body{
+        background-color: orange;
+    }
+ }
+
+ /* from 1824px and up */
+ @media (min-width: 1824px) {
+    body{
+        background-color: aqua;
+    }
+ }
+ /* max-width query */
+ /* from 850px  and up, until 950px*/ 
+ @media (min-width:850px) and (max-width: 950px){
+    body{
+        background-color: purple;
+    }
+ h1,h3{
+    color: aqua;
+    font-size: 100px;
+ }
+ .img1{
+    display:none;
+ }
+}
+
+
+
+
+    </style>
+</head>
+<body>
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil voluptatem animi autem. Odio, quaerat deserunt veniam fugit facere temporibus rem reprehenderit id facilis dolorem consequatur minus, nihil corporis, adipisci magnam!</p>
+    <h1> css media queries</h1>
+    <p> the background will changes according to the viewport width change </p> <br><br>
+    <img class="img1" src="images/social img.jpg"  alt="social">
+    <h3> smartphone- <span  class="details"> from 320px and up</span>  (mid-width:320px) </h3>
+    <p> BLUE</p>
+    <br>
+    <h3> Tablets, ipads (portrait) - <span class="details" from 760px and  up></span> 
+    (min-width: 768px)</h3>
+    <p> GREEN </p>
+    <br>
+    <h3>desktops and  screens - <span class="details"> from 1224px and up </span>
+    (min-width: 1224px) </h3>
+    <p> orange</p>
+    <br>
+
+    <h3>large screens - <span class="details"> from 1824px and up </span>
+    (min-width: 1824px) </h3>
+    <br>
+    
+
+    
+
+    </body>
+</html>

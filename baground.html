@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            color: white;
+            text-align: center;
+            font-size: 50px;
+            height: 30px;
+        }
+        .linear{
+            height: 500px;
+            border: 3px solid red;
+            padding-top: 50px;
+            margin: 50px;
+            background:linear-gradient(to left, white, blue,  green, black);
+        }
+
+        .radial{
+             height: 600px;
+            background:radial-gradient(circle, blue, red,  green, yellow);
+           border-radius: 30px red;
+        }
+
+        .conic{
+            height: 400px;
+            background: conic-gradient(red, pink , yellow);
+            padding-top: 150px;
+        }
+    </style>
+</head>
+<body>
+     <div class="conic">conic gradient example</div>
+     <div class="radial"></div>
+     <div class="linear">Linear gradient</div>
+     
+     
+     
+</body>
+</html>
